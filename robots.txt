@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://kaliatms.ci/sitemap.xml
